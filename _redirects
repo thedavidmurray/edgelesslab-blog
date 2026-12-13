@@ -1,0 +1,4 @@
+# _redirects
+
+# Blog post redirects
+/openai-math-breakthroughs/:splat -> posts/_posts/:splat
